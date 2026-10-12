@@ -1,6 +1,6 @@
 # 🧠 CogniGraph
 
-> **Dark-mode AI learning hub** — Upload anything, understand everything, ask anything.  
+> **Dark-mode AI learning hub** — AI-Powered Knowledge Workspace — Upload, understand, and explore without limits.
 > Powered by **Gemini 2.0 Flash**, **LangGraph RAG**, **JWT + Google OAuth**, and a premium glassmorphism UI.
 
 [![GitHub](https://img.shields.io/badge/GitHub-akcodes--py-blue)](https://github.com/akcodes-py/AI_Knowledge_Workspace)
